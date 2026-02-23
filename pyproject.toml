@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "face-recognition-threshold-calibration"
+version = "0.1.0"
+description = "Calculate FAR, FRR and the equal error rate from genuine and impostor similarity scores, and pick a threshold for a target false accept rate."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["face-recognition", "biometrics", "far-frr", "equal-error-rate", "threshold", "face-verification", "evaluation"]
+
+[project.scripts]
+far-frr = "far_frr.__main__:main"
+
+[tool.setuptools]
+packages = ["far_frr"]
